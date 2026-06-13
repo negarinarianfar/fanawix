@@ -1,4 +1,4 @@
-# Avenix Website
+# Fanawix Website
 
 Next.js + Tailwind CSS + Framer Motion landing page.
 
