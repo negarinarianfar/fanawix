@@ -1,5 +1,5 @@
-import AvenixSite from '@/components/AvenixSite';
+import FanawixSite from '@/components/FanawixSite';
 
 export default function Page() {
-  return <AvenixSite />;
+  return <FanawixSite />;
 }

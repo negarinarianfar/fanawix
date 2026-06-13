@@ -9,7 +9,7 @@ import Projects from './landing/Projects';
 import Services from './landing/Services';
 import TechStrip from './landing/TechStrip';
 
-export default function AvenixSite() {
+export default function FanawixSite() {
   return (
     <main className="relative min-h-screen bg-ink text-zinc-200">
       <div className="noise pointer-events-none fixed inset-0 z-0" />

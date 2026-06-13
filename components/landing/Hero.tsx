@@ -29,7 +29,7 @@ export default function Hero() {
           variants={fadeUp}
           className="text-5xl font-light tracking-[0.42em] text-white md:text-8xl"
         >
-          AVENIX
+          FANAWIX
         </motion.h1>
 
         <motion.p

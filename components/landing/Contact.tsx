@@ -31,7 +31,7 @@ export default function Contact() {
           </motion.p>
           <motion.a
             variants={fadeUp}
-            href="mailto:info@avenix.com"
+            href="mailto:info@fanawix.com"
             className="group mt-8 inline-flex items-center gap-2 rounded-sm bg-gold px-8 py-3 text-sm font-bold text-black transition hover:bg-champagne"
           >
             Start Your Project

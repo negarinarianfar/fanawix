@@ -9,11 +9,11 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Avenix | Negar Arianfar — Web Design & AI',
+  title: 'Fanawix | Negar Arianfar — Web Design & AI',
   description:
     'Negar Arianfar — web design, AI solutions, machine learning research, and reinforcement learning. Based in Mannheim, Germany.',
   openGraph: {
-    title: 'Avenix | Negar Arianfar — Web Design & AI',
+    title: 'Fanawix | Negar Arianfar — Web Design & AI',
     description:
       'Web design, AI solutions, machine learning research, and reinforcement learning by Negar Arianfar in Mannheim, Germany.',
     type: 'website',

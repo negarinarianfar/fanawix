@@ -10,7 +10,7 @@ export default function Logo({ compact = false }: LogoProps) {
         <span className="absolute left-2 top-4 h-1.5 w-8 rotate-45 rounded-full bg-white" />
       </div>
       {!compact && (
-        <span className="text-sm font-semibold tracking-[0.55em] text-white">AVENIX</span>
+        <span className="text-sm font-semibold tracking-[0.55em] text-white">FANAWIX</span>
       )}
     </div>
   );

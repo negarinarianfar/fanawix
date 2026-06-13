@@ -30,15 +30,15 @@ export default function Footer() {
         <div className="space-y-2">
           <p className="flex items-center gap-2">
             <Mail className="h-4 w-4 text-gold" />
-            <a href="mailto:info@avenix.com" className="transition hover:text-gold">
-              info@avenix.com
+            <a href="mailto:info@fanawix.com" className="transition hover:text-gold">
+              info@fanawix.com
             </a>
           </p>
           <p className="flex items-center gap-2">
             <MapPin className="h-4 w-4 text-gold" />
             Mannheim, Germany
           </p>
-          <p className="pt-2">© 2026 Negar Arianfar · Avenix</p>
+          <p className="pt-2">© 2026 Negar Arianfar · Fanawix</p>
         </div>
       </div>
     </footer>
