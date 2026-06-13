@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #050607;
+  --color-panel: #0b0d0f;
+  --color-line: rgba(255, 255, 255, 0.12);
+  --color-gold: #d5a464;
+  --color-champagne: #f2d7ae;
+
+  --font-family-display: Georgia, "Times New Roman", serif;
+  --font-family-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-gold: 0 0 40px rgba(213, 164, 100, 0.18);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #050607;
+  color: #f7f1e8;
+  overflow-x: hidden;
+}
+
+.noise {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 4px 4px;
+  opacity: 0.18;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #9b6a35 0%, #e8c08a 45%, #fff0d7 52%, #a46c32 100%);
+}
+
+.hero-wave {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 45%, rgba(213, 164, 100, 0.28), transparent 28%),
+    radial-gradient(circle at 85% 42%, rgba(213, 164, 100, 0.24), transparent 30%),
+    linear-gradient(90deg, transparent, rgba(213, 164, 100, 0.08), transparent);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 22%, #000 75%, transparent 100%);
+}
+
+.hero-wave::before,
+.hero-wave::after {
+  content: '';
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  top: 38%;
+  height: 240px;
+  background: repeating-radial-gradient(
+    ellipse at center,
+    rgba(213, 164, 100, 0.55) 0 1px,
+    transparent 1px 12px
+  );
+  transform: rotate(-5deg) skewX(-16deg);
+  opacity: 0.5;
+  filter: blur(0.2px);
+}
+
+.hero-wave::after {
+  top: 31%;
+  transform: rotate(5deg) skewX(18deg);
+  opacity: 0.28;
+}
+
+.card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.section-label {
+  letter-spacing: 0.26em;
+  color: #d5a464;
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.glow-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(80px);
+  pointer-events: none;
+}
