@@ -19,14 +19,24 @@ export default function Header() {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 24);
+    };
+
+    handleScroll();
+
+    window.addEventListener('scroll', handleScroll, {
+      passive: true,
+    });
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+    };
   }, []);
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
+
     return () => {
       document.body.style.overflow = '';
     };
@@ -35,23 +45,27 @@ export default function Header() {
   return (
     <>
       <header
-        className={`fixed left-0 right-0 top-0 z-50 border-b transition-all duration-300 ${
+        className={`fixed inset-x-0 top-0 z-50 border-b transition-all duration-300 ${
           scrolled
-            ? 'border-white/10 bg-black/70 backdrop-blur-xl'
+            ? 'border-white/10 bg-black/80 shadow-[0_10px_40px_rgba(0,0,0,0.35)] backdrop-blur-xl'
             : 'border-transparent bg-transparent'
         }`}
       >
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
-          <a href="#home" aria-label="Fanawix home">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
+          <a
+            href="#home"
+            aria-label="Fanawix home"
+            className="relative z-50"
+          >
             <Logo />
           </a>
 
-          <nav className="hidden items-center gap-8 text-xs font-medium text-zinc-300 md:flex">
+          <nav className="hidden items-center gap-7 text-[11px] font-medium uppercase tracking-[0.12em] text-zinc-300 md:flex">
             {navItems.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
-                className="transition-colors hover:text-gold"
+                className="relative py-2 transition-colors duration-300 hover:text-gold"
               >
                 {item.label}
               </a>
@@ -60,18 +74,23 @@ export default function Header() {
 
           <a
             href="#contact"
-            className="hidden rounded-sm bg-gold px-5 py-2 text-xs font-bold text-black transition hover:bg-champagne md:block"
+            className="hidden border border-gold/60 bg-gold/10 px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-gold transition duration-300 hover:bg-gold hover:text-black md:inline-flex"
           >
-            Start a Project
+            Let&apos;s Build
           </a>
 
           <button
             type="button"
             aria-label={open ? 'Close menu' : 'Open menu'}
-            className="rounded-md p-2 text-zinc-200 transition hover:text-gold md:hidden"
-            onClick={() => setOpen((prev) => !prev)}
+            aria-expanded={open}
+            className="relative z-50 rounded-md border border-white/10 p-2 text-zinc-200 transition hover:border-gold/40 hover:text-gold md:hidden"
+            onClick={() => setOpen((previous) => !previous)}
           >
-            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            {open ? (
+              <X className="h-5 w-5" />
+            ) : (
+              <Menu className="h-5 w-5" />
+            )}
           </button>
         </div>
       </header>
@@ -82,37 +101,51 @@ export default function Header() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-40 bg-black/80 backdrop-blur-sm md:hidden"
+            className="fixed inset-0 z-40 bg-black/85 backdrop-blur-md md:hidden"
             onClick={() => setOpen(false)}
           >
             <motion.nav
               initial={{ x: '100%' }}
               animate={{ x: 0 }}
               exit={{ x: '100%' }}
-              transition={{ type: 'spring', damping: 28, stiffness: 320 }}
-              className="absolute right-0 top-0 flex h-full w-[min(100%,320px)] flex-col border-l border-white/10 bg-ink px-6 pb-8 pt-24"
-              onClick={(e) => e.stopPropagation()}
+              transition={{
+                type: 'spring',
+                damping: 28,
+                stiffness: 320,
+              }}
+              className="absolute right-0 top-0 flex h-full w-[min(100%,340px)] flex-col border-l border-white/10 bg-ink px-7 pb-8 pt-24"
+              onClick={(event) => event.stopPropagation()}
             >
-              {navItems.map((item, i) => (
+              <div className="mb-5 text-[10px] uppercase tracking-[0.35em] text-gold">
+                Navigation
+              </div>
+
+              {navItems.map((item, index) => (
                 <motion.a
                   key={item.href}
                   href={item.href}
-                  initial={{ opacity: 0, x: 20 }}
+                  initial={{ opacity: 0, x: 24 }}
                   animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: i * 0.05 }}
-                  className="border-b border-white/5 py-4 text-sm font-medium text-zinc-200 transition hover:text-gold"
+                  transition={{ delay: index * 0.05 }}
+                  className="border-b border-white/5 py-4 text-sm font-medium uppercase tracking-[0.12em] text-zinc-200 transition hover:text-gold"
                   onClick={() => setOpen(false)}
                 >
                   {item.label}
                 </motion.a>
               ))}
+
               <a
                 href="#contact"
-                className="mt-8 rounded-sm bg-gold px-5 py-3 text-center text-sm font-bold text-black"
+                className="mt-8 bg-gold px-5 py-3 text-center text-sm font-bold text-black transition hover:bg-champagne"
                 onClick={() => setOpen(false)}
               >
                 Start a Project
               </a>
+
+              <p className="mt-auto pt-10 text-xs leading-6 text-zinc-500">
+                Web development, software solutions and intelligent digital
+                systems from Mannheim, Germany.
+              </p>
             </motion.nav>
           </motion.div>
         )}
