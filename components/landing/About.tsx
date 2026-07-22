@@ -44,7 +44,7 @@ export default function About() {
           className="relative min-h-[520px] overflow-hidden rounded-xl border border-gold/20 bg-[#0a0a0a]"
         >
           <Image
-            src="public/images/negarin.jpg"
+            src="public/images/Negarin.jpg"
             alt="Negar Arianfar"
             fill
             sizes="(max-width: 1024px) 100vw, 40vw"
