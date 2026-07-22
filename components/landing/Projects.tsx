@@ -16,24 +16,28 @@ const projects = [
     type: 'Website redesign, service pages and ongoing technical support.',
     tag: 'Web Development',
     icon: Sparkles,
+    url: 'https://chmbeauty.de',
   },
   {
     title: 'Raspberry Red Building',
     type: 'Custom author and book website with multilingual content and sales links.',
     tag: 'Custom Website',
     icon: BookOpen,
+    url: 'https://raspberryredbuilding.com',
   },
   {
     title: 'Tehran Market',
     type: 'Multilingual e-commerce website with products, payment and shipping configuration.',
     tag: 'E-Commerce',
     icon: ShoppingBag,
+    url: 'https://tehranmarket.de',
   },
   {
     title: 'SmartLanding AI',
     type: 'Web-based tool for analyzing landing pages and identifying improvement opportunities.',
     tag: 'AI Tool',
     icon: Brain,
+    url: 'https://smartlanding-ai.streamlit.app',
   },
 ];
 
@@ -54,7 +58,7 @@ export default function Projects() {
 
       <div className="grid gap-6 md:grid-cols-2">
         {projects.map(
-          ({ title, type, tag, icon: Icon }, index) => (
+          ({ title, type, tag, icon: Icon, url }, index) => (
             <motion.article
               initial={{ opacity: 0, y: 28 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -92,7 +96,9 @@ export default function Projects() {
                   </p>
 
                   <a
-                    href="#contact"
+                    href={url}
+                    target={url.startsWith('http') ? '_blank' : undefined}
+                    rel={url.startsWith('http') ? 'noopener noreferrer' : undefined}
                     className="mt-6 inline-flex items-center gap-2 text-xs font-medium uppercase tracking-[0.15em] text-gold"
                   >
                     View project
