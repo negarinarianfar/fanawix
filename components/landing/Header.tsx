@@ -8,7 +8,7 @@ import Logo from './Logo';
 const navItems = [
   { label: 'Home', href: '#home' },
   { label: 'Services', href: '#services' },
-  { label: 'Projects', href: '#projects' },
+  { label: 'Projects', href: 'https://negarinstudio.de' },
   { label: 'AI Lab', href: '#ai-lab' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
