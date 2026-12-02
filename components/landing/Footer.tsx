@@ -1,17 +1,12 @@
 import Logo from './Logo';
+import LegalLinks from './LegalLinks';
+import { negarinStudioServicesUrl } from '@/lib/links';
 
 const companyLinks = [
   { label: 'About', href: '#about' },
-  { label: 'Projects', href: '#projects' },
+  { label: 'Products', href: '#products' },
   { label: 'AI Lab', href: '#ai-lab' },
   { label: 'Contact', href: '#contact' },
-];
-
-const serviceLinks = [
-  { label: 'Web Development', href: '#services' },
-  { label: 'Custom Web Solutions', href: '#services' },
-  { label: 'Maintenance & Support', href: '#services' },
-  { label: 'Automation & AI', href: '#services' },
 ];
 
 export default function Footer() {
@@ -23,8 +18,7 @@ export default function Footer() {
           <Logo />
 
           <p className="mt-6 max-w-sm text-sm leading-7 text-zinc-500">
-            Professional websites, custom digital solutions and intelligent
-            systems for businesses, professionals and startups.
+            Independent software and digital product development in Mannheim, Germany.
           </p>
 
           <div className="mt-6 flex gap-3">
@@ -60,9 +54,9 @@ export default function Footer() {
 
         {/* Company */}
         <div>
-          <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+          <h2 className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
             Company
-          </h3>
+          </h2>
 
           <div className="mt-5 flex flex-col gap-3">
             {companyLinks.map((link) => (
@@ -79,28 +73,25 @@ export default function Footer() {
 
         {/* Services */}
         <div>
-          <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+          <h2 className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
             Services
-          </h3>
+          </h2>
 
           <div className="mt-5 flex flex-col gap-3">
-            {serviceLinks.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                className="text-sm text-zinc-500 transition hover:text-gold"
-              >
-                {link.label}
-              </a>
-            ))}
+            <a
+              href={negarinStudioServicesUrl}
+              className="text-sm text-zinc-500 transition hover:text-gold"
+            >
+              Freelance Web Development at Negarin Studio
+            </a>
           </div>
         </div>
 
         {/* Contact */}
         <div>
-          <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
+          <h2 className="text-xs font-semibold uppercase tracking-[0.18em] text-gold">
             Contact
-          </h3>
+          </h2>
 
           <div className="mt-5 space-y-4 text-sm text-zinc-500">
             <p className="flex items-start gap-3">
@@ -131,7 +122,7 @@ export default function Footer() {
             </p>
 
             <p className="leading-6">
-              Available for local and remote projects.
+              Product and research inquiries.
             </p>
           </div>
         </div>
@@ -141,15 +132,7 @@ export default function Footer() {
       <div className="mx-auto mt-14 flex max-w-7xl flex-col gap-4 border-t border-white/10 pt-7 text-xs text-zinc-600 sm:flex-row sm:items-center sm:justify-between">
         <p>© 2026 Negar Arianfar · Fanawix</p>
 
-        <div className="flex gap-5">
-          <a href="/imprint" className="transition hover:text-gold">
-            Imprint
-          </a>
-
-          <a href="/privacy" className="transition hover:text-gold">
-            Privacy Policy
-          </a>
-        </div>
+        <LegalLinks />
       </div>
     </footer>
   );

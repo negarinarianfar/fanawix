@@ -9,14 +9,17 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Fanawix | Negar Arianfar — Web Design & AI',
+  metadataBase: new URL('https://fanawix.com'),
+  icons: { icon: '/logo-mark.webp' },
+  title: 'Fanawix | Independent Software & Digital Product Development',
   description:
-    'Negar Arianfar — web design, AI solutions, machine learning research, and reinforcement learning. Based in Mannheim, Germany.',
+    'Fanawix is an independent software and digital product development brand based in Mannheim, Germany.',
   openGraph: {
-    title: 'Fanawix | Negar Arianfar — Web Design & AI',
+    title: 'Fanawix | Independent Software & Digital Product Development',
     description:
-      'Web design, AI solutions, machine learning research, and reinforcement learning by Negar Arianfar in Mannheim, Germany.',
+      'Explore Fanawix products and AI research. Based in Mannheim, Germany.',
     type: 'website',
+    url: '/',
   },
 };
 

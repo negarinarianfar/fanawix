@@ -4,14 +4,15 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import Logo from './Logo';
+import { negarinStudioServicesUrl } from '@/lib/links';
 
 const navItems = [
   { label: 'Home', href: '#home' },
-  { label: 'Services', href: '#services' },
-  { label: 'Projects', href: 'https://negarinstudio.de' },
+  { label: 'Explore Products', href: '#products' },
   { label: 'AI Lab', href: '#ai-lab' },
   { label: 'About', href: '#about' },
   { label: 'Contact', href: '#contact' },
+  { label: 'Freelance Web Development', href: negarinStudioServicesUrl },
 ];
 
 export default function Header() {
@@ -60,7 +61,7 @@ export default function Header() {
             <Logo />
           </a>
 
-          <nav className="hidden items-center gap-7 text-[11px] font-medium uppercase tracking-[0.12em] text-zinc-300 md:flex">
+          <nav className="hidden items-center gap-7 text-[11px] font-medium uppercase tracking-[0.12em] text-zinc-300 lg:flex">
             {navItems.map((item) => (
               <a
                 key={item.href}
@@ -74,16 +75,16 @@ export default function Header() {
 
           <a
             href="#contact"
-            className="hidden border border-gold/60 bg-gold/10 px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-gold transition duration-300 hover:bg-gold hover:text-black md:inline-flex"
+            className="hidden border border-gold/60 bg-gold/10 px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.12em] text-gold transition duration-300 hover:bg-gold hover:text-black lg:inline-flex"
           >
-            Let&apos;s Build
+            Get in Touch
           </a>
 
           <button
             type="button"
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
-            className="relative z-50 rounded-md border border-white/10 p-2 text-zinc-200 transition hover:border-gold/40 hover:text-gold md:hidden"
+            className="relative z-50 rounded-md border border-white/10 p-2 text-zinc-200 transition hover:border-gold/40 hover:text-gold lg:hidden"
             onClick={() => setOpen((previous) => !previous)}
           >
             {open ? (
@@ -101,7 +102,7 @@ export default function Header() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-40 bg-black/85 backdrop-blur-md md:hidden"
+            className="fixed inset-0 z-40 bg-black/85 backdrop-blur-md lg:hidden"
             onClick={() => setOpen(false)}
           >
             <motion.nav
@@ -139,12 +140,11 @@ export default function Header() {
                 className="mt-8 bg-gold px-5 py-3 text-center text-sm font-bold text-black transition hover:bg-champagne"
                 onClick={() => setOpen(false)}
               >
-                Start a Project
+                Get in Touch
               </a>
 
               <p className="mt-auto pt-10 text-xs leading-6 text-zinc-500">
-                Web development, software solutions and intelligent digital
-                systems from Mannheim, Germany.
+                Independent software and digital product development in Mannheim, Germany.
               </p>
             </motion.nav>
           </motion.div>

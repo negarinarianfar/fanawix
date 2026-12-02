@@ -23,18 +23,17 @@ export default function Contact() {
             variants={fadeUp}
             className="mt-3 font-display text-4xl text-white md:text-5xl"
           >
-            Let&apos;s Build Something Intelligent.
+            Contact Fanawix
           </motion.h2>
           <motion.p variants={fadeUp} className="mx-auto mt-4 max-w-lg text-sm text-zinc-400">
-            Whether you need a website, an AI solution, or research collaboration — reach
-            out and tell me about your project. Based in Mannheim, Germany.
+            Get in touch about Fanawix products or research collaboration.
           </motion.p>
           <motion.a
             variants={fadeUp}
             href="mailto:info@fanawix.com"
             className="group mt-8 inline-flex items-center gap-2 rounded-sm bg-gold px-8 py-3 text-sm font-bold text-black transition hover:bg-champagne"
           >
-            Start Your Project
+            Email Fanawix
             <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
           </motion.a>
         </div>

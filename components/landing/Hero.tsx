@@ -28,26 +28,24 @@ export default function Hero() {
             className="mb-7 flex items-center gap-3 text-[10px] font-medium uppercase tracking-[0.35em] text-gold md:text-xs"
           >
             <span className="h-px w-10 bg-gold/70" />
-            Web · Software · Digital Solutions
+            Independent Product Development
           </motion.div>
 
           <motion.h1
             variants={fadeUp}
             className="max-w-4xl font-display text-5xl font-light leading-[1.05] text-white md:text-7xl lg:text-[78px]"
           >
-            Digital solutions.
+            Independent software.
             <br />
-            Built for{' '}
-            <span className="text-gold">real business.</span>
+            <span className="text-gold">Digital products.</span>
           </motion.h1>
 
           <motion.p
             variants={fadeUp}
             className="mt-7 max-w-2xl text-base leading-8 text-zinc-300 md:text-lg"
           >
-            Fanawix develops professional websites, custom web solutions and
-            scalable digital systems for businesses, professionals and
-            startups.
+            Fanawix is an independent software and digital product development
+            brand based in Mannheim, Germany.
           </motion.p>
 
           <motion.div
@@ -55,10 +53,10 @@ export default function Hero() {
             className="mt-9 flex flex-wrap gap-4"
           >
             <a
-              href="#projects"
+              href="#products"
               className="group inline-flex items-center gap-2 bg-gold px-7 py-3.5 text-sm font-bold text-black transition hover:bg-champagne"
             >
-              View Projects
+              Explore Products
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
 
@@ -66,7 +64,7 @@ export default function Hero() {
               href="#contact"
               className="inline-flex items-center border border-white/20 px-7 py-3.5 text-sm font-semibold text-white transition hover:border-gold hover:text-gold"
             >
-              Start a Project
+              Get in Touch
             </a>
           </motion.div>
 
@@ -76,7 +74,7 @@ export default function Hero() {
           >
             <span className="flex items-center gap-2">
               <Code2 className="h-4 w-4 text-gold" />
-              Custom development
+              Software development
             </span>
 
             <span className="flex items-center gap-2">
@@ -94,18 +92,15 @@ export default function Hero() {
 
           <div className="absolute left-0 top-20 w-[72%] border border-white/10 bg-black/65 p-7 shadow-2xl backdrop-blur-lg">
             <p className="text-[10px] uppercase tracking-[0.3em] text-gold">
-              Core Services
+              Product Development
             </p>
 
             <h2 className="mt-4 font-display text-3xl text-white">
-              Web and software solutions designed around your business.
+              From idea to working software.
             </h2>
 
             <div className="mt-6 space-y-3 text-sm text-zinc-400">
-              <p>01 — Professional websites</p>
-              <p>02 — Custom web solutions</p>
-              <p>03 — Maintenance and support</p>
-              <p>04 — Automation and AI integration</p>
+              <p>Prototyping, development and internal testing.</p>
             </div>
           </div>
 
@@ -114,7 +109,7 @@ export default function Hero() {
               Fanawix
             </p>
             <p className="mt-4 font-display text-2xl leading-snug text-white">
-              From first idea to a reliable digital product.
+              Independent software development in Mannheim.
             </p>
           </div>
         </motion.div>

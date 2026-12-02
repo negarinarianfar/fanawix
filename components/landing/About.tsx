@@ -65,9 +65,9 @@ export default function About() {
               Founder
             </p>
 
-            <h3 className="mt-2 font-display text-3xl text-white">
+            <p className="mt-2 font-display text-3xl text-white">
               Negar Arianfar
-            </h3>
+            </p>
 
             <p className="mt-2 text-sm text-zinc-300">
               Software & Web Developer
@@ -90,32 +90,30 @@ export default function About() {
             variants={fadeUp}
             className="mt-3 font-display text-4xl leading-tight text-white md:text-5xl"
           >
-            Hi, I&apos;m Negar Arianfar.
+            About Fanawix
           </motion.h2>
 
           <motion.p
             variants={fadeUp}
             className="mt-4 text-sm font-medium uppercase tracking-[0.15em] text-gold"
           >
-            Software & Web Developer
+            Independent Software & Digital Product Development
           </motion.p>
 
           <motion.p
             variants={fadeUp}
             className="mt-7 max-w-2xl text-base leading-8 text-zinc-400"
           >
-            I am a software and web developer based in Mannheim, combining
-            technical development with business and project management
-            experience.
+            Fanawix is an independent software and digital product development
+            brand based in Mannheim, Germany.
           </motion.p>
 
           <motion.p
             variants={fadeUp}
             className="mt-4 max-w-2xl text-base leading-8 text-zinc-400"
           >
-            Through Fanawix, I build professional websites, custom digital
-            solutions and scalable systems that help businesses improve their
-            online presence and simplify their processes.
+            Founder Negar Arianfar combines software development with business
+            and project management experience.
           </motion.p>
 
           <motion.div
@@ -139,7 +137,7 @@ export default function About() {
             href="#contact"
             className="mt-9 inline-flex bg-gold px-7 py-3.5 text-sm font-bold text-black transition hover:bg-champagne"
           >
-            Work With Me
+            Contact Fanawix
           </motion.a>
         </motion.div>
       </div>

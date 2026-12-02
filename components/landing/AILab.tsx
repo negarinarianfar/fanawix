@@ -23,10 +23,10 @@ export default function AILab() {
         viewport={{ once: true, margin: '-60px' }}
         variants={stagger}
       >
-        <SectionTitle label="AI Lab" title="Research & Development" />
+        <SectionTitle label="AI & Innovation Lab" title="Research & Development" />
         <motion.p variants={fadeUp} className="leading-7 text-zinc-400">
-          My research focuses on reinforcement learning and machine learning — building
-          intelligent systems that learn, adapt, and make better decisions over time.
+          The lab explores reinforcement learning, machine learning, and how
+          these methods can support decision-making.
         </motion.p>
         <motion.ul variants={fadeUp} className="mt-6 space-y-3 text-sm text-zinc-300">
           {focusAreas.map((item) => (

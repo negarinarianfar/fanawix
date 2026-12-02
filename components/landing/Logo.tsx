@@ -1,20 +1,19 @@
-type LogoProps = {
-  compact?: boolean;
-};
-
 import Image from 'next/image';
 
 export default function Logo() {
   return (
     <div className="flex items-center gap-3">
-      <Image
-        src="/Logo.png"
-        alt="Fanawix Logo"
-        width={42}
-        height={42}
-        priority
-        className="object-contain"
-      />
+      <div className="grid size-[42px] shrink-0 place-items-center">
+        <Image
+          src="/logo-mark.webp"
+          alt="Fanawix Logo"
+          width={374}
+          height={490}
+          sizes="28px"
+          priority
+          className="h-9 w-auto object-contain"
+        />
+      </div>
 
       <div className="leading-none">
         <div className="text-sm font-semibold tracking-[0.45em] text-gold">

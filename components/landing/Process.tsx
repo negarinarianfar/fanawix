@@ -5,17 +5,17 @@ import { fadeUp, stagger } from '@/lib/animations';
 import SectionTitle from './SectionTitle';
 
 const steps = [
-  { title: 'Discovery', text: 'Understand your goals, audience, and constraints.' },
-  { title: 'Design', text: 'Shape the experience with clarity and purpose.' },
-  { title: 'Development', text: 'Build with modern tools and solid engineering.' },
-  { title: 'Launch', text: 'Deploy and ensure everything works smoothly.' },
-  { title: 'Growth', text: 'Iterate and improve based on real feedback.' },
+  { title: 'Discovery', text: 'Define the problem and identify who the product is for.' },
+  { title: 'Prototyping', text: 'Explore the concept and try out the core interactions.' },
+  { title: 'Development', text: 'Turn the concept into working software.' },
+  { title: 'Internal Testing', text: 'Evaluate the build and identify issues in private.' },
+  { title: 'Iteration', text: 'Refine the product based on what testing reveals.' },
 ];
 
 export default function Process() {
   return (
     <section className="relative z-10 mx-auto max-w-7xl px-5 py-12">
-      <SectionTitle label="How I Work" title="From Idea to Impact" />
+      <SectionTitle label="How Fanawix Works" title="Product Development Process" />
       <motion.div
         initial="hidden"
         whileInView="visible"
